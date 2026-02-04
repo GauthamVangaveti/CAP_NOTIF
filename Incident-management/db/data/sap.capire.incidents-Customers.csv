@@ -1,0 +1,2 @@
+ID,firstName,lastName,email,phone,creditCardNo,createdAt,createdBy,modifiedAt,modifiedBy
+CUST1,Test,1234,test1@gmail.com,99878889,A123456

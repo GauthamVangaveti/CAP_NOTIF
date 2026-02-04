@@ -1,0 +1,14 @@
+@server=http://localhost:4004
+
+@service=/odata/v4/admin
+
+######
+GET {{server}}{{service}}/MaintainanceItem
+
+######
+POST {{server}}{{service}}/MaintainanceItem
+Content-Type: application/json
+
+{
+ "ProblemDescription" : "Test"
+}

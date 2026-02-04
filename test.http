@@ -1,0 +1,15 @@
+### GET All Records
+ 
+GET http://localhost:4004/odata/v4/Service/EmployeeS
+ 
+ 
+### Post new data
+ 
+POST http://localhost:4004/odata/v4/Service/EmployeeS
+Content-Type: application/json
+ 
+{
+    "ID" : "888",
+    "NAME" : "ATOS2",
+    "DESIGNATION" : "CONSULTANT"
+}
